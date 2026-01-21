@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <script src="https://kit.fontawesome.com/a14ae32021.js" crossorigin="anonymous"></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This one is for my 𝓷𝓸𝓷𝓸</title>
+
+    <style type="text/css">
+        @font-face {
+            font-family: digit;
+            src: url('digital-7_mono.ttf') format("truetype");
+        }
+        /* Add any other necessary styles here */
+        audio { display: none; } /* Hide the audio element */
+    </style>
+    
+    <link href="default.css" type="text/css" rel="stylesheet">
+    <script type="text/javascript" src="jquery.js"></script>
+    <script type="text/javascript" src="garden.js"></script>
+    <script type="text/javascript" src="functions.js"></script>
+</head>
+
+<body>
+    <div id="mainDiv">
+        <audio id="backgroundAudio">
+            <source src="song1.mp3" type="audio/mpeg">
+            Your browser does not support the audio tag.
+        </audio>
+        <div id="content">
+            <div id="code">
+                <span class="comments">/**</span><br />
+                <span class="space"/><span class="comments">*THE CODE OF Our Journey</span><br />
+                <span class="space"/><span class="comments">*/</span><br />
+                Hey Gorgeous ❤️ ✨  !<br />
+                Do you remember the day we first met?<br />
+                <span class="comments">// Zamalek- Bis University - 2022. </span><br />
+                Since that day a spark begun;<br />
+                <span class="comments">// Your Eyes Your Laugh Your Jealousy 😂.</span><br />
+                Your everything got imprinted in my heart;<br />
+                As the time went on;<br />
+                The Bond grew stronger and stronger;<br />
+                Journey from Infatuation to Addiction;<br />
+                We have traveled a long way together;<br />
+                There have been fights ;<br />
+                <span class="comments">// And I'm sure there will be more 🔪 👊.</span><br />
+                But our Bond will always grow back Stronger;<br />
+                <br>
+                <br>
+                All I want to say is:<br />
+Girl, I will always be here with you, forever. Every heartbeat of mine belongs to you, and every day I hope to become the man you truly deserve. Please keep me in your heart, take care of yourself, stay safe, and never forget — you are never alone, because my love will always be with you. <br>
+                   
+                <span class="comments">// Memories //</span><br />
+                <span class="comments">On 18th- December- 2022.</span>
+               <br> I don’t know how it started, but suddenly all I wanted was to be with you 😂♥. I found myself getting ready and heading toward you without thinking twice, my heart racing the whole way. Everything felt like a beautiful adventure, just because the destination was you. And when I finally saw you, the happiness in my heart erased every tired step I had taken 😂♥. <br />
+
+<br>That night in Zamalek City, when we watched the 2022 World Cup final together and saw Messi lift the trophy, became the happiest moment of my life. Celebrating with you, laughing, shouting, and sharing that joy side by side — nothing in the world could ever compare to that feeling. Being with you in that moment made everything perfect, and I knew then that every second with you is a blessing 😂♥.</br>
+                
+<br>Nayera (Nono), you are my favorite memory, my safest place, and my greatest happiness. No matter how hard the road is, walking it with you makes everything beautiful. Stay with me, always. 😂♥<br>
+                
+<br>
+rbna ydeem 7odnk wel kodwa w f5aadek ♥.
+            </br>
+
+                
+            </div>
+            <div id="loveHeart">
+                <canvas id="garden"></canvas>
+                <div id="words">
+                    <div id="messages">
+                        一緒に FOREVER
+                        <div id="elapseClock"></div>
+                    </div>
+                    <div id="loveu">
+                        Your Protector, Supporter <br/>
+                        <div class="signature">- Anas</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        var offsetX = $("#loveHeart").width() / 2;
+        var offsetY = $("#loveHeart").height() / 2 - 55;
+        var together = new Date();
+        together.setFullYear(2022, 4, 29);
+        together.setHours(16);
+        together.setMinutes(30);
+        together.setSeconds(0);
+        together.setMilliseconds(0);
+
+        if (!document.createElement('canvas').getContext) {
+            var msg = document.createElement("div");
+            msg.id = "errorMsg";
+            msg.innerHTML = "Your browser doesn't support HTML5!<br/>Recommend use Chrome 14+/IE 9+/Firefox 7+/Safari 4+";
+            document.body.appendChild(msg);
+            $("#code").css("display", "none");
+            $("#copyright").css("position", "absolute");
+            $("#copyright").css("bottom", "10px");
+            document.execCommand("stop");
+        } else {
+            setTimeout(function () {
+                startHeartAnimation();
+            }, 5000);
+
+            timeElapse(together);
+            setInterval(function () {
+                timeElapse(together);
+            }, 500);
+
+            adjustCodePosition();
+            $("#code").typewriter();
+        }
+
+        // Play audio when the user clicks anywhere on the page
+        document.addEventListener('click', function() {
+            const audio = document.getElementById('backgroundAudio');
+            audio.play().catch(function(error) {
+                console.error("Error playing audio: ", error);
+            });
+            // Remove the click event listener after the first click
+            document.removeEventListener('click', arguments.callee);
+        });
+
+        // Custom alert prompting the user to click
+        window.onload = function() {
+            alert("♥ دوسي دوسة واحدة ع الشاشة اول ما الموقع يفتح");
+        };
+    </script>
+</body>
+</html>
